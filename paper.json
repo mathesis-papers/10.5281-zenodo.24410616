@@ -31,6 +31,7 @@
     "concept_doi": "10.5281/zenodo.24410616",
     "current_version": 2,
     "doi": "10.5281/zenodo.24410617",
+    "kind": "note",
     "lean_source": {
       "revision": "42aeb4e95344fb1ea9d2042d02ff1a5589faaacb",
       "url": "https://github.com/the-omega-institute/trureturing/blob/42aeb4e95344fb1ea9d2042d02ff1a5589faaacb/D5/S3/Combinatorics/Hankel/SunA006077Result.lean"
@@ -55,10 +56,12 @@
     "title": "Inertia extensions of Krattenthaler's identity for Sun's Hankel determinant conjecture",
     "versions": [
       {
+        "changelog": null,
         "previous_version": null,
         "published_on": "2026-11-23T04:43:31.308618291Z",
         "revision": "2",
-        "version": 2
+        "version": 2,
+        "version_label": null
       }
     ],
     "work": "sun-a006077-hankel-determinants"
